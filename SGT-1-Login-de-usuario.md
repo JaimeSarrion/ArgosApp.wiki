@@ -37,7 +37,7 @@ Nombre del campo | Descripción | Obligatorio | Criterios de aceptación | Espec
 
 ### Issues
 
-- [ ]  [**Crear proyecto, modelo de Médico y UsuarioRepository**]()
+- [ ]  [**Crear proyecto, modelo de Médico**]()
 - [ ]  [**Crear acciones, vistas y métodos de servicio para el registro de un nuevo usuario**]()
 - [ ]  [**Login de usuarios registrados**]()
 - [ ] [**Autenticación**]()
