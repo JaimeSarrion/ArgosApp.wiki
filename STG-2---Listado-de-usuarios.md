@@ -22,7 +22,8 @@ Nombre | Tipo | Descripción |
 + Los pacientes han de estar ordenados alfabéticamente.
 
 ### Issues
-
+- [ ] [Crear acceso desde el menú principal]()
 - [ ] [Listado de pacientes]()
 - [ ] [Barra de buscador]()
 - [ ] [Gestión de pacientes]()
+
