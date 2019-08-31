@@ -22,8 +22,8 @@ Nombre | Tipo | Descripción |
 + Los pacientes han de estar ordenados alfabéticamente.
 
 ### Issues
-- [ ] [Crear acceso desde el menú principal]()
-- [ ] [Listado de pacientes]()
-- [ ] [Barra de buscador]()
-- [ ] [Gestión de pacientes]()
+- [ ] [Crear acceso desde el menú principal](https://github.com/JaimeSarrion/ArgosApp/issues/7)
+- [ ] [Listado de pacientes](https://github.com/JaimeSarrion/ArgosApp/issues/8)
+- [ ] [Barra de buscador](https://github.com/JaimeSarrion/ArgosApp/issues/9)
+- [ ] [Gestión de pacientes](https://github.com/JaimeSarrion/ArgosApp/issues/10)
 
