@@ -37,9 +37,9 @@ Nombre del campo | Descripción | Obligatorio | Criterios de aceptación | Espec
 
 ### Issues
 
-- [ ]  [**Crear proyecto, modelo de Médico**](https://github.com/JaimeSarrion/ArgosApp/issues/1)
-- [ ]  [**Crear acciones, vistas y métodos de servicio para el registro de un nuevo usuario**](https://github.com/JaimeSarrion/ArgosApp/issues/2)
-- [ ]  [**Login de usuarios registrados**](https://github.com/JaimeSarrion/ArgosApp/issues/3)
-- [ ] [**Autenticación**](https://github.com/JaimeSarrion/ArgosApp/issues/4)
+- [x]  [**Crear proyecto, modelo de Médico**](https://github.com/JaimeSarrion/ArgosApp/issues/1)
+- [x]  [**Crear acciones, vistas y métodos de servicio para el registro de un nuevo usuario**](https://github.com/JaimeSarrion/ArgosApp/issues/2)
+- [x]  [**Login de usuarios registrados**](https://github.com/JaimeSarrion/ArgosApp/issues/3)
+- [x] [**Autenticación**](https://github.com/JaimeSarrion/ArgosApp/issues/4)
 
 
